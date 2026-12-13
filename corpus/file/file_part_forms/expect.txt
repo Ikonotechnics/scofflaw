@@ -1,0 +1,14 @@
+entry|forms|forms.scaffold
+part|forms|Terrain|Terrain|forms|-
+part|forms|Spot|Spot(1, 2)|forms|-
+part|forms|Name|Name("x")|forms|-
+part|forms|Weight|Weight(grams: 5)|forms|-
+part|forms|Odd|Odd(Some(1))|forms|-
+part|forms|Odd2|Odd2(None)|forms|-
+part|forms|Table|Table({"a": 1, "b": 2})|forms|-
+part|forms|Grid|Grid([[1], [2, 3]])|forms|-
+part|forms|Unit|Unit()|forms|-
+part|forms|Tup|Tup((1, "a"))|forms|-
+part|forms|Ch|Ch('c')|forms|-
+decode|forms|Spot|SpotPart(1, 2)
+decode|forms|Name|NamePart("x")

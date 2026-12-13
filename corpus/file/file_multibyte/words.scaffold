@@ -1,0 +1,5 @@
+// café ☃ 😀
+[
+    (id: "café", parts: [Name("über ☃ 😀"), Weight(grams: 3)]),
+    (id: "plain", parts: [Name("a\u{e9}\n")]),
+]

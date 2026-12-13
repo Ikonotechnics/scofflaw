@@ -1,0 +1,1 @@
+[(id: "a", parts: [Melee(bonus: 1, sides: 2)]), (id: "b", from: "a", overwrites: [Melee(sides: 9)])]

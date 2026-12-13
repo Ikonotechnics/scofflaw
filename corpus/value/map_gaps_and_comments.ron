@@ -1,0 +1,4 @@
+// cites: P-map, P-map-entry, P-skip
+// type: IntMap
+{ /* a */ 1 /* b */ : /* c */ "a" /* d */ , // e
+ 2 : "b" }

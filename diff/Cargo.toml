@@ -1,0 +1,17 @@
+[package]
+name = "scofflaw-diff"
+description = "The oracle side of scofflaw's own decoder: RON 0.10.1 as the expected answer. Not published."
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99.1"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# Its own workspace root: RON stays out of the library's dependency tree and Cargo.lock.
+[workspace]
+
+[dependencies]
+# A version beside each path, so `cargo deny` (wildcards = "deny") reads no wildcard.
+scofflaw = { path = "..", version = "0.1", features = ["testing"] }
+ron = "=0.10.1"
+serde = { version = "1", features = ["derive"] }

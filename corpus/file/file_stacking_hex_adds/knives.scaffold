@@ -1,0 +1,6 @@
+[
+    (id: "blade", abstract: true, parts: [Melee(bonus: 0xA, sides: 4)]),
+    (id: "keen", abstract: true, parts: [Melee(bonus: 0x3, sides: 4)]),
+    (id: "honed", abstract: true, parts: [Melee(bonus: -0x1, sides: 4)]),
+    (id: "knife", from: "blade", with: ["keen", "honed"]),
+]

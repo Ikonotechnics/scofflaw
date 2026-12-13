@@ -1,0 +1,5 @@
+// cites: P-value, P-some
+// type: OptPlain
+// departure: Extension
+#![enable(implicit_some)]
+(x: 5)

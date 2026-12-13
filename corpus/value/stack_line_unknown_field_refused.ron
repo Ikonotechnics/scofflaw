@@ -1,0 +1,3 @@
+// cites: P-stack-rule
+// type: StackLine
+(part: "M", field: "b", rule: Add(cap: 1), note: "x")

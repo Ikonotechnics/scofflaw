@@ -1,0 +1,5 @@
+entry|a|dup.scaffold
+part|a|Terrain|Terrain|a|-
+entry|b|dup.scaffold
+part|b|Terrain|Terrain|b|-
+fault|dup.scaffold|a|a second entry of this id; the first is in dup.scaffold

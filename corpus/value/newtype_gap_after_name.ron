@@ -1,0 +1,3 @@
+// cites: P-newtype-struct, P-skip
+// type: Label
+Label /* a */ ( /* b */ "x" /* c */ )

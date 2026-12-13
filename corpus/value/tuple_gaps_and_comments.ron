@@ -1,0 +1,4 @@
+// cites: P-tuple, P-elements, P-skip
+// type: Pair
+( /* a */ 1 /* b */ , // c
+ "x" /* d */ )

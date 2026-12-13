@@ -1,0 +1,3 @@
+[
+    (id: "base", parts: [Note(text: "ok")]),
+]

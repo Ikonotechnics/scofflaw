@@ -1,0 +1,7 @@
+entry|a|plain.scaffold
+part|a|Melee|Melee(bonus: 1, sides: 2)|a|-
+decode|a|Melee|MeleePart { bonus: 1, sides: 2 }
+entry|b|plain.scaffold
+part|b|Melee|Melee(bonus: 1, sides: 9)|a|-
+decode|b|Melee|MeleePart { bonus: 1, sides: 9 }
+field|b|Melee|sides|9|b|a|

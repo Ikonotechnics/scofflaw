@@ -1,0 +1,3 @@
+// cites: P-enum-struct, P-skip
+// type: Shape
+Tri /* a */ (a: 1, b: 2,)

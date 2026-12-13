@@ -1,0 +1,5 @@
+[
+    (id: "a", parts: [Terrain]),
+    (id: "a", parts: [Opaque]),
+    (id: "b", parts: [Terrain]),
+]

@@ -1,0 +1,4 @@
+// cites: P-ident, P-unit-struct-word
+// type: Inventory
+// departure: RawIdent
+r#Inventory

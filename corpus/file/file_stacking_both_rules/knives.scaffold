@@ -1,0 +1,5 @@
+[
+    (id: "keen", abstract: true, parts: [Melee(bonus: 3, sides: 4), Grade(high)]),
+    (id: "honed", abstract: true, parts: [Melee(bonus: 4, sides: 4), Grade(high)]),
+    (id: "knife", with: ["keen", "honed"]),
+]

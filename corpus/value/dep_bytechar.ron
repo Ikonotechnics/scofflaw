@@ -1,0 +1,4 @@
+// cites: P-char, P-int-dec
+// type: u8
+// departure: ByteChar
+b'a'

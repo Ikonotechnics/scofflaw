@@ -1,0 +1,3 @@
+[
+    (id: "x", parts: [Note(r#type: "x")]),
+]

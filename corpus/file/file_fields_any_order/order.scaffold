@@ -1,0 +1,4 @@
+[
+    (uses: [], parts: [Terrain], with: [], id: "a", abstract: false),
+    (drop: [], overwrites: [], from: "a", id: "b"),
+]

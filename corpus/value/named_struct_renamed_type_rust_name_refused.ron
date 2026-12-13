@@ -1,0 +1,3 @@
+// cites: P-struct-name-check
+// type: Boxed
+Boxed(size: 3)

@@ -1,0 +1,3 @@
+// cites: P-unicode-escape, P-string-escape
+// type: String
+"\u{41}\u{e9}\u{1F600}\u{000041}"

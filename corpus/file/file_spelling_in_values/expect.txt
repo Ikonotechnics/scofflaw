@@ -1,0 +1,8 @@
+entry|text|spelling.scaffold
+part|text|Note|Note(text: "0x1 0b1 1_000 inf NaN r#type 1i32 .5 007", tag: '_')|text|-
+part|text|Name|Name("br#\\"x\\"#")|text|-
+decode|text|Name|NamePart("br#\\"x\\"#")
+entry|chars|spelling.scaffold
+part|chars|Mark|Mark('#')|chars|-
+part|chars|Mark2|Mark2('b')|chars|-
+part|chars|Mark3|Mark3('r')|chars|-

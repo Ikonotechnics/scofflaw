@@ -1,0 +1,1 @@
+fault|a.scaffold|the whole file|line 3, column 1: the text ended inside a value

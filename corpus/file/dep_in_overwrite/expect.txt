@@ -1,0 +1,8 @@
+entry|base|base.scaffold
+part|base|Melee|Melee(bonus: 1, sides: 6)|base|-
+decode|base|Melee|MeleePart { bonus: 1, sides: 6 }
+entry|sword|patch.scaffold
+part|sword|Melee|Melee(bonus: 1, sides: 0b11)|base|-
+decode|sword|Melee|err: line 1, column 24 of a part base.scaffold wrote, as an overwrite or a stack in patch.scaffold rewrote it: BinaryInt is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `0b11)`
+refused|sword|Melee|line 1, column 24 of a part base.scaffold wrote, as an overwrite or a stack in patch.scaffold rewrote it: BinaryInt is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `0b11)`
+field|sword|Melee|sides|0b11|sword|base|

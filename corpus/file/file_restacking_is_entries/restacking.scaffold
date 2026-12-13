@@ -1,0 +1,5 @@
+// A name that only ends in the letters `stacking.scaffold` is a file of entries.
+[
+    (id: "keen", abstract: true, parts: [Melee(bonus: 3, sides: 4)]),
+    (id: "knife", from: "keen"),
+]

@@ -1,0 +1,8 @@
+entry|potion|uses.scaffold
+use|potion|drink|Heal(2) ; Cure("rot")|potion|-
+use|potion|throw|Splash(1)|potion|-
+use|potion|sniff||potion|-
+entry|tonic|uses.scaffold
+use|tonic|throw|Splash(1)|potion|-
+use|tonic|sniff||potion|-
+use|tonic|drink|Heal(5)|tonic|potion

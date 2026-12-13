@@ -1,0 +1,3 @@
+entry|x|form.scaffold
+part|x|Weight|Weight(grams: r#"a"b"#)|x|-
+refused|x|Weight|form.scaffold, line 2, column 37: RawString is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `r#"a"b"#)`

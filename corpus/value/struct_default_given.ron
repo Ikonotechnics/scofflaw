@@ -1,0 +1,3 @@
+// cites: P-struct, P-field
+// type: Defaults
+(a: 1, b: 2, c: Some("x"))

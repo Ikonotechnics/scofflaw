@@ -1,0 +1,4 @@
+// cites: P-depth-limit, P-named-struct
+// type: Any
+// departure: TooDeep
+N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: N(a: 1)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))

@@ -1,0 +1,3 @@
+// cites: P-tuple, P-struct-name-check
+// type: Pair
+Pair(1, "x")

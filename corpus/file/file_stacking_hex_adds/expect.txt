@@ -1,0 +1,15 @@
+entry|blade|knives.scaffold|abstract
+part|blade|Melee|Melee(bonus: 0xA, sides: 4)|?|?
+decode|blade|Melee|MeleePart { bonus: 10, sides: 4 }
+entry|keen|knives.scaffold|abstract
+part|keen|Melee|Melee(bonus: 0x3, sides: 4)|?|?
+decode|keen|Melee|MeleePart { bonus: 3, sides: 4 }
+entry|honed|knives.scaffold|abstract
+part|honed|Melee|Melee(bonus: -0x1, sides: 4)|?|?
+decode|honed|Melee|MeleePart { bonus: -1, sides: 4 }
+entry|knife|knives.scaffold
+part|knife|Melee|Melee(bonus: 12, sides: 4)|honed|keen
+decode|knife|Melee|MeleePart { bonus: 12, sides: 4 }
+field|knife|Melee|bonus|12|knife|blade|keen,honed
+clash|clash: knife Melee.bonus by keen, honed: 12
+clash|clash: knife Melee.sides by keen, honed: 4

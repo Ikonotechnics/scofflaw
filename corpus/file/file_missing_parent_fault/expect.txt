@@ -1,0 +1,3 @@
+fault|orphan.scaffold|ghost|no parent nobody
+entry|ok|orphan.scaffold
+part|ok|Terrain|Terrain|ok|-

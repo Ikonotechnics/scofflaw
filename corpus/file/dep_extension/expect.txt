@@ -1,0 +1,1 @@
+fault|form.scaffold|the whole file|line 1, column 1: Extension is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `#![enable(unwrap`

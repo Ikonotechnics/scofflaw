@@ -1,0 +1,6 @@
+# cargo-fuzz needs a nightly for its sanitizer flags. Pinned by name so a run is repeatable; installing it is a step of
+# its own: `rustup toolchain install nightly-2026-11-18 --profile minimal`. Until it is there, the gate's `fuzz-smoke`
+# check reads red.
+[toolchain]
+channel = "nightly-2026-11-18"
+profile = "minimal"

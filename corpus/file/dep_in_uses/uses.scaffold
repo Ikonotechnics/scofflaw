@@ -1,0 +1,3 @@
+[
+    (id: "p", uses: [(verb: "drink", do: [Heal(0o7)])]),
+]

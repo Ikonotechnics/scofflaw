@@ -1,0 +1,4 @@
+// cites: P-ident, P-field
+// type: Renamed
+// departure: RawIdent
+(r#type: "x", n2: 1)

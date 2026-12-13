@@ -1,0 +1,4 @@
+// cites: P-float, P-field
+// type: Any
+// departure: InfNan
+(x: NaN)

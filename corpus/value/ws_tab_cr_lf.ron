@@ -1,0 +1,5 @@
+// cites: P-ws-char, P-skip
+// type: VecI32
+[1,	2,
+3,
+	4 ,  5]

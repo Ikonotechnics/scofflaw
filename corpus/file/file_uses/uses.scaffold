@@ -1,0 +1,8 @@
+[
+    (id: "potion", uses: [
+        UseEntry(verb: "drink", do: [Heal(2), Cure("rot")]),
+        (do: [Splash(1)], verb: "throw"),
+        (verb: "sniff", do: [],),
+    ]),
+    (id: "tonic", from: "potion", uses: [(verb: "drink", do: [Heal(5)])]),
+]

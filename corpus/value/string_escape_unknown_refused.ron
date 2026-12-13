@@ -1,0 +1,3 @@
+// cites: P-string-escape
+// type: String
+"a\qb"

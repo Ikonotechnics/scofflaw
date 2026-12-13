@@ -1,0 +1,27 @@
+# `cargo deny check`'s rules for scofflaw. The licences are exactly those the current tree needs:
+# MIT and Apache-2.0 for nearly every crate, Unicode-3.0 for unicode-ident's data, Zlib for foldhash. A new
+# dependency with another licence reads red until a person adds it here, by name.
+
+[graph]
+all-features = true
+
+[advisories]
+yanked = "deny"
+unmaintained = "all"
+
+[licenses]
+allow = ["MIT", "Apache-2.0", "Unicode-3.0", "Zlib"]
+confidence-threshold = 0.9
+
+# fuzz/ alone: libfuzzer-sys is `(MIT OR Apache-2.0) AND NCSA`, a dev tool never shipped in the crate.
+[[licenses.exceptions]]
+allow = ["NCSA"]
+crate = "libfuzzer-sys"
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

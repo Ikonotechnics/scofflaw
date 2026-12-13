@@ -1,0 +1,3 @@
+// cites: P-enum-tuple, P-skip
+// type: Shape
+Rect /* a */ (1, 2,)

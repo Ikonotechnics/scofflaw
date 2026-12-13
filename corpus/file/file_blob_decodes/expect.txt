@@ -1,0 +1,3 @@
+entry|b|blob.scaffold
+part|b|Blob|Blob([104, 105])|b|-
+decode|b|Blob|Blob(Buf([104, 105]))

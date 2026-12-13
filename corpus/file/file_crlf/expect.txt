@@ -1,0 +1,8 @@
+entry|a|crlf.scaffold
+part|a|Weight|Weight(grams: 5)|a|-
+part|a|Name|Name("x")|a|-
+decode|a|Name|NamePart("x")
+entry|b|crlf.scaffold
+part|b|Weight|Weight(grams: 5)|a|-
+part|b|Name|Name("x")|a|-
+decode|b|Name|NamePart("x")

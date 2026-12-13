@@ -1,0 +1,6 @@
+// A small world: a parent, a child and a child that drops.
+[
+    (id: "wall", abstract: true, parts: [Terrain, Opaque, Weight(grams: 9000)]),
+    (id: "rampart", from: "wall", parts: [Name("rampart")]),
+    (id: "gap", from: "rampart", drop: ["Opaque"]),
+]

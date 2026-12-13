@@ -1,0 +1,4 @@
+// cites: P-ident, P-field
+// type: Lax
+// departure: NonAsciiIdent
+(a: 1, é: 2, b: "s")

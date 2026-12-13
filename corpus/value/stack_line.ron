@@ -1,0 +1,3 @@
+// cites: P-stack-rule, P-rule-add
+// type: StackLine
+StackRule(part: "Melee", field: "bonus", rule: Add(cap: 5))

@@ -1,0 +1,3 @@
+// cites: P-enum-newtype
+// type: Shape
+Circle("x")

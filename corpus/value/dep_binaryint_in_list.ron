@@ -1,0 +1,4 @@
+// cites: P-int-dec, P-list
+// type: VecI32
+// departure: BinaryInt
+[1, 0b11]

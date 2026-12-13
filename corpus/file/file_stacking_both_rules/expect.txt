@@ -1,0 +1,17 @@
+entry|keen|knives.scaffold|abstract
+part|keen|Melee|Melee(bonus: 3, sides: 4)|?|?
+part|keen|Grade|Grade(high)|?|?
+decode|keen|Melee|MeleePart { bonus: 3, sides: 4 }
+entry|honed|knives.scaffold|abstract
+part|honed|Melee|Melee(bonus: 4, sides: 4)|?|?
+part|honed|Grade|Grade(high)|?|?
+decode|honed|Melee|MeleePart { bonus: 4, sides: 4 }
+entry|knife|knives.scaffold
+part|knife|Melee|Melee(bonus: 7, sides: 4)|honed|keen
+part|knife|Grade|Grade(high)|honed|keen
+decode|knife|Melee|MeleePart { bonus: 7, sides: 4 }
+field|knife|Melee|bonus|7|knife|-|keen,honed
+field|knife|Grade|0|high|knife|-|keen,honed
+clash|clash: knife Melee.bonus by keen, honed: 7
+clash|clash: knife Melee.sides by keen, honed: 4
+clash|clash: knife Grade.0 by keen, honed: high (held)

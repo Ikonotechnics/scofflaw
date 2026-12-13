@@ -1,0 +1,5 @@
+// cites: P-value
+// type: Strict
+// departure: Extension
+#![enable(explicit_struct_names)]
+Strict(bonus: 1, sides: 2)

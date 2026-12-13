@@ -1,0 +1,1 @@
+StackLine { part: "Melee", field: "bonus", rule: Add { cap: 5 } }

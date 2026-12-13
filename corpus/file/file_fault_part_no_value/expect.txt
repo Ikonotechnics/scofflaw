@@ -1,0 +1,3 @@
+entry|a|a.scaffold
+part|a|Bad|Bad(1 2)|a|-
+refused|a|Bad|a.scaffold, line 1, column 26: expected `,` or the closing bracket, near `2)`

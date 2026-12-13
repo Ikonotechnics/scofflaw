@@ -1,0 +1,106 @@
+# The gate on every push, so no check waits on someone remembering to run it (the fix plan of 2026-12-11, change 1).
+# Each step is one check of `tools/gate.py`, by `--only`, so a red names its check. The checks need nothing but the
+# toolchains run in `checks`; `deny`, `audit` and `fuzz-smoke` need tools built from source, so they run in `tools`,
+# which is slower and caches what it builds. The repository is private, so each run spends Actions minutes.
+#
+# The gate runs cargo with `--offline`, so each tree's crates are fetched first, by its own lockfile.
+name: gate
+
+on: push
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: never
+  # The toolchain the gate runs on, and the nightly `fuzz/rust-toolchain.toml` pins.
+  STABLE: "1.99.1"
+  # The oldest toolchain the library supports (`rust-version` of Cargo.toml); the `msrv` step builds every target on it.
+  MSRV: "1.88"
+  NIGHTLY: nightly-2026-11-18
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - name: Toolchains
+        run: |
+          rustup toolchain install "$STABLE" --profile minimal --component clippy,rustfmt
+          rustup default "$STABLE"
+          # clippy reads fuzz/ on the nightly it pins.
+          rustup toolchain install "$NIGHTLY" --profile minimal --component clippy
+      - name: Fetch each tree's crates
+        run: |
+          cargo fetch --locked
+          (cd diff && cargo fetch --locked)
+          (cd fuzz && cargo fetch --locked)
+      - name: test
+        run: python3 tools/gate.py --only test
+      - name: test --release
+        run: python3 tools/gate.py --only "test --release"
+      - name: clippy
+        run: python3 tools/gate.py --only clippy
+      - name: fmt
+        run: python3 tools/gate.py --only fmt
+      - name: spec
+        run: python3 tools/gate.py --only spec
+      - name: unsafe
+        run: python3 tools/gate.py --only unsafe
+      - name: no-io
+        run: python3 tools/gate.py --only no-io
+      - name: surface
+        run: python3 tools/gate.py --only surface
+      - name: diff
+        run: python3 tools/gate.py --only diff
+      - name: lints
+        run: python3 tools/gate.py --only lints
+      - name: msrv
+        run: |
+          rustup toolchain install "$MSRV" --profile minimal
+          cargo +"$MSRV" check --all-targets --locked --offline
+
+  tools:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CARGO_FUZZ: "0.13.2"
+      CARGO_DENY: "0.22.3"
+      CARGO_AUDIT: "0.23.0"
+    steps:
+      - uses: actions/checkout@v6
+      - name: Toolchains
+        run: |
+          rustup toolchain install "$STABLE" --profile minimal
+          rustup default "$STABLE"
+          rustup toolchain install "$NIGHTLY" --profile minimal
+      - name: The built tools, kept between runs
+        id: tools
+        uses: actions/cache@v6
+        with:
+          path: ~/gate-tools
+          key: gate-tools-${{ runner.os }}-${{ env.STABLE }}-fuzz-${{ env.CARGO_FUZZ }}-deny-${{ env.CARGO_DENY }}-audit-${{ env.CARGO_AUDIT }}
+      - name: Build cargo-fuzz, cargo-deny and cargo-audit
+        if: steps.tools.outputs.cache-hit != 'true'
+        run: |
+          cargo install --locked --root ~/gate-tools cargo-fuzz --version "$CARGO_FUZZ"
+          cargo install --locked --root ~/gate-tools cargo-deny --version "$CARGO_DENY"
+          cargo install --locked --root ~/gate-tools cargo-audit --version "$CARGO_AUDIT"
+      - name: Put the tools on PATH
+        run: echo "$HOME/gate-tools/bin" >> "$GITHUB_PATH"
+      - name: Fetch each tree's crates
+        run: |
+          cargo fetch --locked
+          (cd diff && cargo fetch --locked)
+          (cd fuzz && cargo fetch --locked)
+      - name: deny
+        run: python3 tools/gate.py --only deny
+      - name: audit
+        run: python3 tools/gate.py --only audit
+      - name: fuzz-smoke
+        run: python3 tools/gate.py --only fuzz-smoke

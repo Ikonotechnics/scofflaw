@@ -1,0 +1,4 @@
+// cites: P-text, P-line-comment
+// type: VecI32
+[1, //  control  here
+ 2]

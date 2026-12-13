@@ -1,0 +1,4 @@
+// cites: P-ident, P-struct, P-field
+// type: Any
+// departure: NonAsciiIdent
+(ŏ: 1)

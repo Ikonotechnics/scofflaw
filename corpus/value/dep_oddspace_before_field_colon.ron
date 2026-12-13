@@ -1,0 +1,4 @@
+// cites: P-ws-char, P-struct, P-field
+// type: Inner
+// departure: OddSpace
+(kind : A, x: 1)

@@ -1,0 +1,3 @@
+// cites: P-tuple-struct
+// type: Point
+Point/**/(1, 2)

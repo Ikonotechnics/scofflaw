@@ -1,0 +1,1 @@
+fault|form.scaffold|the whole file|line 2, column 14: OddSpace is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `‎ parts: [Terrai`

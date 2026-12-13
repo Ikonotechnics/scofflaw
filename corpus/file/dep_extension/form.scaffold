@@ -1,0 +1,4 @@
+#![enable(unwrap_newtypes)]
+[
+    (id: "x", parts: [Terrain]),
+]

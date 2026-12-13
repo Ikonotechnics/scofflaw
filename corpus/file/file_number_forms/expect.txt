@@ -1,0 +1,2 @@
+entry|n|numbers.scaffold
+part|n|Weight|Weight(grams: 0x1F, scale: 1.5e3, neg: -7, plus: +2, hexneg: -0x10, small: 1E-2, big: 18446744073709551615)|n|-

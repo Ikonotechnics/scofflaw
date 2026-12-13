@@ -1,0 +1,3 @@
+// cites: P-value, P-list, P-map, P-tuple
+// type: Any
+[{1: (2, 3)}, [(4)], ()]

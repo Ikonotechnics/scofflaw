@@ -1,0 +1,3 @@
+[
+    (id: "base", parts: [Melee(bonus: 1, sides: 6)]),
+]

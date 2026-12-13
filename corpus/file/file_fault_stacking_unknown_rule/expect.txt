@@ -1,0 +1,4 @@
+entry|a|things.scaffold
+part|a|Melee|Melee(bonus: 1, sides: 6)|a|-
+decode|a|Melee|MeleePart { bonus: 1, sides: 6 }
+fault|stacking.scaffold|the whole file|line 1, column 40: unknown variant `Halve`, expected `Add` or `Step`

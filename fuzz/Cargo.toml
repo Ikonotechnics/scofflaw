@@ -1,0 +1,55 @@
+[package]
+name = "scofflaw-fuzz"
+description = "cargo-fuzz over scofflaw's decoder against RON 0.10.1. Not published."
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+# Its own workspace root, as `diff/`'s: RON and libFuzzer stay out of the library's dependency tree and Cargo.lock.
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4"
+# A version beside the path, so `cargo deny` (wildcards = "deny") reads no wildcard.
+scofflaw-diff = { path = "../diff", version = "0.0.0" }
+# The library itself, for the targets that read file sets and the field scanner; `testing` as `diff/` turns it on.
+scofflaw = { path = "..", version = "0.1", features = ["testing"] }
+
+# cargo-fuzz builds in release: overflow and debug assertions stay on, so an arithmetic slip in the decoder panics
+# where a test build would.
+[profile.release]
+overflow-checks = true
+debug-assertions = true
+debug = 1
+
+[[bin]]
+name = "differential"
+path = "fuzz_targets/differential.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "read"
+path = "fuzz_targets/read.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "reread"
+path = "fuzz_targets/reread.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "fields"
+path = "fuzz_targets/fields.rs"
+test = false
+doc = false
+bench = false

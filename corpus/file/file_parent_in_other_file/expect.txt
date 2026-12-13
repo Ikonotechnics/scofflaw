@@ -1,0 +1,10 @@
+entry|base|a_base.scaffold|abstract
+part|base|Spot|Spot(1, 2)|?|?
+part|base|Opaque|Opaque|?|?
+decode|base|Spot|SpotPart(1, 2)
+entry|kid|b_kid.scaffold
+part|kid|Spot|Spot(1, 2)|base|-
+part|kid|Opaque|Opaque|base|-
+part|kid|Name|Name("kid")|kid|-
+decode|kid|Spot|SpotPart(1, 2)
+decode|kid|Name|NamePart("kid")

@@ -1,0 +1,4 @@
+// cites: P-line-comment
+// type: VecI32
+[1, // inf NaN 0b1 1_0
+ 2]

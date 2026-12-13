@@ -1,0 +1,4 @@
+// cites: P-string
+// type: Buf
+// departure: ByteString
+br#"hi"#

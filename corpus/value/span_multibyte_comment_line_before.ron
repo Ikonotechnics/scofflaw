@@ -1,0 +1,4 @@
+// cites: P-span-position, P-text, P-line-comment
+// type: VecI32
+[1, // é☃😀
+  2 x]

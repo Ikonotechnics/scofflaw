@@ -1,0 +1,8 @@
+target/
+artifacts/
+coverage/
+# Written from corpus/value by `tools/gate.py --seeds`, never by hand.
+seeds/
+seeds-read/
+seeds-reread/
+seeds-fields/

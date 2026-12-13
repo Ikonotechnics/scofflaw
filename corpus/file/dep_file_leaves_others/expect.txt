@@ -1,0 +1,7 @@
+entry|good|a_good.scaffold
+part|good|Terrain|Terrain|good|-
+entry|bad|b_bad.scaffold
+part|bad|Weight|Weight(grams: 1_0)|bad|-
+refused|bad|Weight|b_bad.scaffold, line 1, column 36: Underscore is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `1_0)`
+entry|also|b_bad.scaffold
+part|also|Opaque|Opaque|also|-

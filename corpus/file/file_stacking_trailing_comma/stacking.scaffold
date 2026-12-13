@@ -1,0 +1,1 @@
+[(part: "Melee", field: "sides", rule: Add(cap: 20,),),]

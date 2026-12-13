@@ -1,0 +1,4 @@
+// cites: P-skip, P-named-struct, P-field, P-struct
+// type: Strict
+Strict /* a */ ( /* b */ bonus /* c */ : /* d */ 1 /* e */ , // f
+ sides : 2 /* g */ , /* h */ )

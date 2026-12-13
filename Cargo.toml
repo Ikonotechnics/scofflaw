@@ -1,0 +1,53 @@
+[package]
+name = "scofflaw"
+description = "Reads .scaffold files, data entries with parents, mixins, drops and field overwrites, and flattens each to a plain list of parts."
+version = "0.1.0"
+edition = "2024"
+# The oldest Rust the library builds and passes its tests on: 1.88 is the first release with `let` chains, which the code
+# uses. The gate itself runs on a newer toolchain (CONTRIBUTING.md); CI checks this one builds.
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+# Comes off at the 0.1.0 publish, which waits on the fuzz hours.
+publish = false
+repository = "https://github.com/ikonotechnics/scofflaw"
+readme = "README.md"
+keywords = ["ron", "gamedev", "data", "inheritance", "serde"]
+categories = ["parser-implementations", "game-development", "config"]
+# What a package ships: the library, the README and the two licence texts. docs/, tools/ and bench/ are this workspace's
+# own records and name the machine they were written on (ruled 2026-12-10, Q7a). tests/ stays in the repo: its tests
+# read corpus/ and docs/FORMAT.md, which the package leaves out, so they could not run from it (ruled 2026-12-12).
+include = ["/src/**/*.rs", "/Cargo.toml", "/README.md", "/LICENSE-MIT", "/LICENSE-APACHE"]
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+hashbrown = "0.16"
+foldhash = "0.2"
+
+# `testing` exports the `*_for_tests` hooks the crate's own tests, `diff/` and `fuzz/` read the internals by.
+# It is off by default, so the published surface carries none of them; `tools/gate.py --only surface` holds that.
+[features]
+testing = []
+
+# The crate's own tests turn `testing` on by naming the crate itself with it, so a plain `cargo test` builds them.
+[dev-dependencies]
+scofflaw = { path = ".", features = ["testing"] }
+
+# The lints the crate holds its own code to.
+# A lossy cast takes `try_from` or `From`, and a panic takes `get` or a typed fallback; where neither fits, `#[expect]`
+# with a reason. `tools/gate.py` reads red if one of these goes missing or below `deny`.
+[lints.clippy]
+cast_possible_truncation = "deny"
+cast_sign_loss = "deny"
+cast_possible_wrap = "deny"
+cast_precision_loss = "deny"
+cast_lossless = "deny"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+string_slice = "deny"
+
+# Overflow is checked in a release build too: a stack that wraps silently in one build and
+# panics in another would read two ways. A workspace that links this crate sets the same for it in its own root.
+[profile.release]
+overflow-checks = true

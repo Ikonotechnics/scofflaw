@@ -1,0 +1,4 @@
+// cites: P-block-comment, P-skip
+// type: VecI32
+[1, /* two */ 2, /* multi
+ line */ 3]

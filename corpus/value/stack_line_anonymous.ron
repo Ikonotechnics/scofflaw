@@ -1,0 +1,3 @@
+// cites: P-stack-rule, P-rule-step
+// type: StackLine
+(part: "Grade", field: "mood", rule: Step(ladder: ["a", "b"], neutral: "a"))

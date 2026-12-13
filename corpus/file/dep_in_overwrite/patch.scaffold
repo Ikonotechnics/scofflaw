@@ -1,0 +1,3 @@
+[
+    (id: "sword", from: "base", overwrites: [Melee(sides: 0b11)]),
+]

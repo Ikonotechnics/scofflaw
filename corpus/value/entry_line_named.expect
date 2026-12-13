@@ -1,0 +1,1 @@
+EntryLine { id: "a", from: "", is_abstract: false, with: [], parts: [], overwrites: [], drop: [], uses: [] }

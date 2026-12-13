@@ -1,0 +1,1 @@
+fault|a.scaffold|the whole file|line 1, column 22: expected a bool, near `yes)]\\u{a}`

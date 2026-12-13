@@ -1,0 +1,6 @@
+entry|a|named.scaffold
+part|a|Terrain|Terrain|a|-
+entry|b|named.scaffold
+part|b|Opaque|Opaque|b|-
+entry|c|named.scaffold
+part|c|Weight|Weight(grams: 1)|c|-

@@ -1,0 +1,4 @@
+// cites: P-line-comment, P-block-comment
+// type: VecI32
+[1, // /* not a block
+ 2]

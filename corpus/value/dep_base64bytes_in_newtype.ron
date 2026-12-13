@@ -1,0 +1,4 @@
+// cites: P-string, P-newtype-struct
+// type: Blob
+// departure: Base64Bytes
+Blob("aGk=")

@@ -1,0 +1,7 @@
+// first
+[
+    (id: "a",
+     parts: [Weight(grams: 5),
+             Name("x")]),
+    (id: "b", from: "a"), // end
+]

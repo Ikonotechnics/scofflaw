@@ -1,0 +1,1 @@
+fault|a.scaffold|the whole file|line 1, column 12: unknown field `colour`, expected one of `id`, `from`, `abstract`, `with`, `parts`, `overwrites`, `drop`, `uses`

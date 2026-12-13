@@ -1,0 +1,1 @@
+EntryLine { id: "wall", from: "base", is_abstract: true, with: ["m"], parts: [Unit, Seq([Str("x")])], overwrites: [Map([(Str("sides"), U64(8))])], drop: ["A"], uses: [UseLine { verb: "v", effects: [Seq([U64(1)])] }] }

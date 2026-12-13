@@ -1,0 +1,4 @@
+// cites: P-int-dec, P-field
+// type: Strict
+// departure: OctalInt
+(bonus: 0o7, sides: 1)

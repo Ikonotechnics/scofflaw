@@ -1,0 +1,1 @@
+Seq([U64(1), Str("a"), F64(2.5), Bool(true)])

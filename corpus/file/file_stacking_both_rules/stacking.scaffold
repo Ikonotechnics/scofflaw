@@ -1,0 +1,5 @@
+// Both rule kinds.
+[
+    StackRule(part: "Melee", field: "bonus", rule: Add(cap: 0x10)),
+    (rule: Step(neutral: "mid", ladder: ["low", "mid", "high"]), field: "0", part: "Grade"), /* last */
+]

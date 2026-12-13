@@ -1,0 +1,5 @@
+[
+    Entry(id: "a", parts: [Terrain],),
+    Entry /* gap */ (id: "b", parts: [Opaque]),
+    (id: "c", parts: [Weight(grams: 1)],),
+]

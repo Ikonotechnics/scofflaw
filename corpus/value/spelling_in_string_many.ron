@@ -1,0 +1,3 @@
+// cites: P-string
+// type: String
+"0b1 0o7 1_000 inf NaN r#x 1i32 .5 007 ''' \\x41"

@@ -1,0 +1,15 @@
+[
+    (id: "forms", parts: [
+        Terrain,
+        Spot(1, 2),
+        Name("x"),
+        Weight(grams: 5),
+        Odd(Some(1)),
+        Odd2(None),
+        Table({"a": 1, "b": 2}),
+        Grid([[1], [2, 3]]),
+        Unit(),
+        Tup((1, "a")),
+        Ch('c'),
+    ]),
+]

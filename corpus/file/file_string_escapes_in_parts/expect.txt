@@ -1,0 +1,2 @@
+entry|e|escapes.scaffold
+part|e|Note|Note(text: "a\\n\\r\\t\\0\\\\\\"\\'\\u{41}\\u{1F600}", tag: '\\'', other: '\\u{e9}')|e|-

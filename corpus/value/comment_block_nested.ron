@@ -1,0 +1,3 @@
+// cites: P-block-comment
+// type: VecI32
+[1, /* a /* b */ still a */ 2]

@@ -1,0 +1,3 @@
+// cites: P-entry, P-entry-field, P-part-value
+// type: EntryLine
+(id: "wall", abstract: true, parts: [Terrain, Name("x")], drop: ["A"], with: ["m"], overwrites: [Melee(sides: 8)], from: "base", uses: [(verb: "v", do: [E(1)])])

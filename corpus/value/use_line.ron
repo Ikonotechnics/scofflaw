@@ -1,0 +1,3 @@
+// cites: P-use-entry, P-part-value
+// type: UseLine
+(verb: "drink", do: [Heal(2), Cure("rot")])

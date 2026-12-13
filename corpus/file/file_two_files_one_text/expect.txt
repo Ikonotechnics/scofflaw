@@ -1,0 +1,8 @@
+entry|a|one.scaffold
+part|a|Weight|Weight(grams: 5)|a|-
+part|a|Terrain|Terrain|a|-
+entry|b|two.scaffold
+part|b|Weight|Weight(grams: 5)|b|-
+entry|c|two.scaffold
+part|c|Terrain|Terrain|a|-
+part|c|Weight|Weight(grams: 5)|c|a

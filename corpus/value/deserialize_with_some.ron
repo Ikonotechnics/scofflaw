@@ -1,0 +1,3 @@
+// cites: P-some, P-field
+// type: OptWith
+(x: Some(3))

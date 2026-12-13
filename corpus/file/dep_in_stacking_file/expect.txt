@@ -1,0 +1,3 @@
+entry|a|things.scaffold
+part|a|Terrain|Terrain|a|-
+fault|stacking.scaffold|the whole file|line 1, column 49: Underscore is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `1_0))]\\u{a}`

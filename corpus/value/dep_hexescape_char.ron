@@ -1,0 +1,4 @@
+// cites: P-string-escape, P-char
+// type: char
+// departure: HexEscape
+'\x41'

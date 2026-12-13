@@ -1,0 +1,6 @@
+entry|base|base.scaffold
+part|base|Note|Note(text: "ok")|base|-
+entry|kid|patch.scaffold
+part|kid|Note|Note(text: "\\x41")|base|-
+refused|kid|Note|line 1, column 13 of a part base.scaffold wrote, as an overwrite or a stack in patch.scaffold rewrote it: HexEscape is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near `\\x41")`
+field|kid|Note|text|"\\x41"|kid|base|

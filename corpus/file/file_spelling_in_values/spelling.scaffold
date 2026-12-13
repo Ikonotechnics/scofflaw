@@ -1,0 +1,6 @@
+[
+    // 0b1 0o7 1_000 inf NaN r#x 1i32 .5 007
+    (id: "text", parts: [Note(text: "0x1 0b1 1_000 inf NaN r#type 1i32 .5 007", tag: '_'), Name("br#\"x\"#")]),
+    /* b'a' r"x" 'x' #![enable(implicit_some)] */
+    (id: "chars", parts: [Mark('#'), Mark2('b'), Mark3('r')]),
+]

@@ -1,0 +1,3 @@
+// cites: P-rule-add, P-skip
+// type: Rule
+Add /* a */ ( /* b */ cap : 5 , )

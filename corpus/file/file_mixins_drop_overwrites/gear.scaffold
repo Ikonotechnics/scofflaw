@@ -1,0 +1,6 @@
+[
+    (id: "blade", abstract: true, parts: [Melee(bonus: 0, sides: 6)]),
+    (id: "keen", abstract: true, overwrites: [Melee(bonus: 2)]),
+    (id: "dull", abstract: true, parts: [Opaque, Terrain]),
+    (id: "sabre", from: "blade", with: ["keen", "dull"], drop: ["Terrain"], overwrites: [Melee(sides: 8)]),
+]

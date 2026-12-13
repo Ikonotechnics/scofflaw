@@ -1,0 +1,3 @@
+[
+    (id: "kid", from: "base", overwrites: [Note(text: "\x41")]),
+]

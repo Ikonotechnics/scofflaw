@@ -1,0 +1,5 @@
+// cites: P-line-comment, P-skip
+// type: VecI32
+[1, // two follows
+ 2, // three
+ 3]

@@ -1,0 +1,14 @@
+entry|blade|gear.scaffold|abstract
+part|blade|Melee|Melee(bonus: 0, sides: 6)|?|?
+decode|blade|Melee|MeleePart { bonus: 0, sides: 6 }
+entry|keen|gear.scaffold|abstract
+entry|dull|gear.scaffold|abstract
+part|dull|Opaque|Opaque|?|?
+part|dull|Terrain|Terrain|?|?
+entry|sabre|gear.scaffold
+part|sabre|Melee|Melee(bonus: 2, sides: 8)|blade|-
+part|sabre|Opaque|Opaque|dull|-
+decode|sabre|Melee|MeleePart { bonus: 2, sides: 8 }
+dropped|sabre|Terrain|sabre
+field|sabre|Melee|bonus|2|keen|blade|
+field|sabre|Melee|sides|8|sabre|blade|

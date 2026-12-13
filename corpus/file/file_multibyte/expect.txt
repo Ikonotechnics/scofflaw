@@ -1,0 +1,7 @@
+entry|café|words.scaffold
+part|café|Name|Name("über ☃ 😀")|café|-
+part|café|Weight|Weight(grams: 3)|café|-
+decode|café|Name|NamePart("über ☃ 😀")
+entry|plain|words.scaffold
+part|plain|Name|Name("a\\u{e9}\\n")|plain|-
+decode|plain|Name|NamePart("aé\\n")

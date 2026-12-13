@@ -1,0 +1,4 @@
+// cites: P-span-position, P-text
+// type: VecI32
+[1,
+ /*é*/ x]

@@ -1,0 +1,3 @@
+// cites: P-newtype-struct, P-struct-name-check
+// type: Label
+Name("x")

@@ -1,0 +1,3 @@
+// cites: P-enum-struct
+// type: Shape
+Tri(a: 1, b: 2)

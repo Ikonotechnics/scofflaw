@@ -1,0 +1,3 @@
+// cites: P-enum-newtype, P-skip
+// type: Shape
+Circle /* a */ ( 3 , )

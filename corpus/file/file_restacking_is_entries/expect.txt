@@ -1,0 +1,6 @@
+entry|keen|restacking.scaffold|abstract
+part|keen|Melee|Melee(bonus: 3, sides: 4)|?|?
+decode|keen|Melee|MeleePart { bonus: 3, sides: 4 }
+entry|knife|restacking.scaffold
+part|knife|Melee|Melee(bonus: 3, sides: 4)|keen|-
+decode|knife|Melee|MeleePart { bonus: 3, sides: 4 }

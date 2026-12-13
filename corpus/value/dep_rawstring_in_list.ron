@@ -1,0 +1,4 @@
+// cites: P-string, P-list
+// type: VecStr
+// departure: RawString
+["a", r"b"]

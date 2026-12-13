@@ -1,0 +1,5 @@
+// cites: P-span-position, P-string
+// type: VecStr
+["a
+b
+c" x]

@@ -1,0 +1,4 @@
+[
+    (id: "base", abstract: true, parts: [Note(text: "0b1 inf", tag: '_', count: 1)]),
+    (id: "kid", from: "base", overwrites: [Note(text: "r#x 1_0 NaN", tag: '#')]),
+]

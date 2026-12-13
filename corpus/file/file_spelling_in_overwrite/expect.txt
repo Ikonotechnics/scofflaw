@@ -1,0 +1,6 @@
+entry|base|spelling.scaffold|abstract
+part|base|Note|Note(text: "0b1 inf", tag: '_', count: 1)|?|?
+entry|kid|spelling.scaffold
+part|kid|Note|Note(text: "r#x 1_0 NaN", tag: '#', count: 1)|base|-
+field|kid|Note|text|"r#x 1_0 NaN"|kid|base|
+field|kid|Note|tag|'#'|kid|base|

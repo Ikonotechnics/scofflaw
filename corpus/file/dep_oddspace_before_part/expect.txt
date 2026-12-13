@@ -1,0 +1,4 @@
+entry|x|form.scaffold
+part|x|Weight| /* c */ Weight(grams: 1)|x|-
+part|x|Terrain|Terrain|x|-
+refused|x|Weight|form.scaffold, line 2, column 24: OddSpace is outside scofflaw's subset of RON (docs/SPEC.md, Departures), near ` /* c */ Weight(`

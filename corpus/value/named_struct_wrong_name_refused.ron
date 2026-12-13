@@ -1,0 +1,3 @@
+// cites: P-named-struct, P-struct-name-check
+// type: Strict
+Melee(bonus: 1, sides: 2)

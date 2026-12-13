@@ -1,0 +1,1 @@
+[(id: "base", abstract: true, parts: [Spot(1, 2), Opaque])]

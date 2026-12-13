@@ -1,0 +1,16 @@
+entry|wall|things.scaffold|abstract
+part|wall|Terrain|Terrain|?|?
+part|wall|Opaque|Opaque|?|?
+part|wall|Weight|Weight(grams: 9000)|?|?
+entry|rampart|things.scaffold
+part|rampart|Terrain|Terrain|wall|-
+part|rampart|Opaque|Opaque|wall|-
+part|rampart|Weight|Weight(grams: 9000)|wall|-
+part|rampart|Name|Name("rampart")|rampart|-
+decode|rampart|Name|NamePart("rampart")
+entry|gap|things.scaffold
+part|gap|Terrain|Terrain|wall|-
+part|gap|Weight|Weight(grams: 9000)|wall|-
+part|gap|Name|Name("rampart")|rampart|-
+decode|gap|Name|NamePart("rampart")
+dropped|gap|Opaque|gap
